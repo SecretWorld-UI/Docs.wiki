@@ -1,6 +1,6 @@
 ## Folders
 * [com](com)
-* [Components](Components)
+* [Components](com\Components)
 * [GUI](GUI)
 * [GUIFramework](GUIFramework)
 * [mx](mx)
