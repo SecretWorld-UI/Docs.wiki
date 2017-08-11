@@ -4,5 +4,3 @@
 * [PatcherInterface](PatcherInterface)
 * [Utils](Utils)
 ---
-## Files
-* [PrecompiledClasses.as](PrecompiledClasses)
