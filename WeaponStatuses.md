@@ -1,0 +1,10 @@
+## Files
+* [AssaultRifleWeaponStatus.as](AssaultRifleWeaponStatus)
+* [BladeWeaponStatus.as](BladeWeaponStatus)
+* [BloodWeaponStatus.as](BloodWeaponStatus)
+* [ChaosWeaponStatus.as](ChaosWeaponStatus)
+* [ElementalWeaponStatus.as](ElementalWeaponStatus)
+* [FistWeaponStatus.as](FistWeaponStatus)
+* [HammerWeaponStatus.as](HammerWeaponStatus)
+* [PistolWeaponStatus.as](PistolWeaponStatus)
+* [ShotgunWeaponStatus.as](ShotgunWeaponStatus)
