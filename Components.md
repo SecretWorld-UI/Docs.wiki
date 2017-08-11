@@ -20,7 +20,7 @@
 * [FCButton.as](FCButton)
 * [FCSlider.as](FCSlider)
 * [HealthBar.as](HealthBar)
-* [HealthBar2.as](HealthBar)
+* [HealthBar2.as](HealthBar2)
 * [ItemComponent.as](ItemComponent)
 * [ItemSlot.as](ItemSlot)
 * [ListHeader.as](ListHeader)
